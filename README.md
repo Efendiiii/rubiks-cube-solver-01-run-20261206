@@ -6,9 +6,12 @@
 
 A Rubik's Cube 3x3x3 solver in pure TypeScript: Kociemba two-phase IDA* search with runtime-generated pruning tables (sliceTwist, sliceFlip, and a joint TwistFlip table), three whole-cube orientations (one per axis), and a deterministic two-pass node budget — a small budget secures a solution for every cube first, then the remaining pool goes to the longest cubes. The kit's two-phase solver is a safety-net fallback so every instance is always answered. Every solution is replayed by an independent verifier before it is written.
 
-## Results (grade-local, to be filled after the first grade run)
+## Results (grade-local)
 
-- Practice set: **TBD** (10/10 answered, passed) — house baseline (kit two-phase, 22-move cap): 564,967
+- Practice set: **661,332** (10/10 answered, passed) — lengths 21, 20, 20, 20, 20, 19, 21, 19, 20, 18 (avg 19.8), wall 9.4/9.6s on one CPU (16% of the 60s budget)
+- Random 10-cube sets (same scramble distribution, kit generator): **702,274 / 697,359 / 669,408**
+- House baseline (kit two-phase, 22-move cap): 564,967
+- Determinism: two executions reproduce byte for byte (L1 regrade)
 
 ## Layout
 

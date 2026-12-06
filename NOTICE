@@ -1,0 +1,17 @@
+NOTICE — attributions for rubiks-cube-solver-01-run-20261206
+
+- Two-phase algorithm: Herbert Kociemba (1992), Cube Explorer / kociemba.org.
+- Safety-net fallback solver (src/fallback-cube.mjs, src/fallback-twophase.mjs):
+  cubejs 1.3.2, MIT, "Copyright (c) 2013-2017 Petri Lehtinen
+  <petri@digip.org>", "Copyright (c) 2018 Ludovic Fernandez", as shipped in
+  the competition kit (baselines/two-phase/, MIT). Used unmodified as the
+  fallback that guarantees every instance is answered (only the import path
+  in fallback-twophase.mjs was adjusted to match the file names here).
+- Stronger solver (src/cube.ts, src/coord.ts, src/tables.ts, src/search.ts,
+  src/sym.ts, src/verify.ts, main.ts): written from scratch for this entry,
+  following the published two-phase algorithm and the symmetry-compressed
+  pruning-table design of Shuang Chen's min2phase (dual GPLv3 + MIT; this
+  adaptation follows the MIT option with attribution). No min2phase source
+  file is vendored or copied verbatim.
+- God's Number / subgroup structure: Rokicki, Kociemba, Davidson, Dethridge
+  (cube20.org).
